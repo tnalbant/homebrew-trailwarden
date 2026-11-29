@@ -9,8 +9,8 @@
 class TrailwardenCli < Formula
   desc "Local audit trail for coding agents (CLI + MCP server)"
   homepage "https://github.com/tnalbant/trailwarden"
-  url "https://github.com/tnalbant/trailwarden/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "8f402e679365d3035ebaf304f8e68e071bf3cebee5b6cd0daf8d53ec844a32f4"
+  url "https://github.com/tnalbant/trailwarden/archive/refs/tags/v0.9.0.tar.gz"
+  sha256 "a3c226923c2977bed3e4eb2f0234fefadcade79387dfcb9222de9944ff5c2930"
   license "Apache-2.0"
 
   depends_on xcode: ["16.0", :build]
