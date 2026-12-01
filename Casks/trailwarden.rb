@@ -7,8 +7,8 @@
 # `sha256` is filled in by scripts/publish.sh from the release's SHA256SUMS. Leave the placeholder.
 
 cask "trailwarden" do
-  version "0.9.0"
-  sha256 "5a07bcf5e03b0c24320e3f0c8228d3db374882b3099a4ce475f200e77e071704"
+  version "1.0.0"
+  sha256 "a7d1c8a82e02c00307885dcbc0f0df27e7186f64ef3010786de9b09836c9ddfe"
 
   url "https://github.com/tnalbant/trailwarden/releases/download/v#{version}/Trailwarden-#{version}.dmg"
   name "Trailwarden"
